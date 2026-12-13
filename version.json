@@ -1,10 +1,10 @@
 {
- "v": "2.4",
- "build": 19,
- "file": "game-19.html",
- "sha256": "6e6bc5e5667dddd12903d562edea609b85203825707d5f935e8b148994263144",
- "notes": "Epic new battle music.",
- "date": "2026-12-13 14:47 UTC",
+ "v": "2.4.1",
+ "build": 20,
+ "file": "game-20.html",
+ "sha256": "8e8ce5e03c759bb3f5c3022f211a4a168c820b7fabd0818afdd07dd6d30a9e48",
+ "notes": "Faster, punchier battle music.",
+ "date": "2026-12-13 14:51 UTC",
  "shell": 1,
  "apk": "",
  "exe": ""
