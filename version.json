@@ -1,10 +1,10 @@
 {
- "v": "2.2",
- "build": 13,
- "file": "game-13.html",
- "sha256": "81534ced3a7b34a8dec495fcf5c6e760b5a77c89d1c10df16c86bc884635a0f9",
- "notes": "Self-updating apps: from now on Sigilborn updates itself.",
- "date": "2026-12-13 14:18 UTC",
+ "v": "2.2.1",
+ "build": 14,
+ "file": "game-14.html",
+ "sha256": "19e06fdaf6256888819a5da654d348f974bfae6c71a31058d4f05402bc4cf3f9",
+ "notes": "Cleaner app name: just Sigilborn.",
+ "date": "2026-12-13 14:20 UTC",
  "shell": 1,
  "apk": "",
  "exe": ""
