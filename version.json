@@ -1,10 +1,10 @@
 {
- "v": "2.2.2",
- "build": 15,
- "file": "game-15.html",
- "sha256": "a50bf09a4f54b53c59fc0d2f5e8c29d011364b41067433a1f265678f046c5086",
- "notes": "App is now just called Sigilborn; version shown in the main menu corner.",
- "date": "2026-12-13 14:21 UTC",
+ "v": "2.3",
+ "build": 16,
+ "file": "game-16.html",
+ "sha256": "d9a41af275bcf63b63488c1c1aca3ca2acc0d0492b7a9b74ef4dc0040d6186e3",
+ "notes": "New calm menu music, and music no longer skips or glitches.",
+ "date": "2026-12-13 14:34 UTC",
  "shell": 1,
  "apk": "",
  "exe": ""
