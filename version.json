@@ -1,0 +1,11 @@
+{
+ "v": "2.2",
+ "build": 13,
+ "file": "game-13.html",
+ "sha256": "81534ced3a7b34a8dec495fcf5c6e760b5a77c89d1c10df16c86bc884635a0f9",
+ "notes": "Self-updating apps: from now on Sigilborn updates itself.",
+ "date": "2026-12-13 14:18 UTC",
+ "shell": 1,
+ "apk": "",
+ "exe": ""
+}
