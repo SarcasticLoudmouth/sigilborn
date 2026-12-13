@@ -1,10 +1,10 @@
 {
- "v": "2.3.2",
- "build": 18,
- "file": "game-18.html",
- "sha256": "992b16d25ee598f15299b34109b1ddb368624d867f91bbdef7fd13156c7de182",
- "notes": "Menu music: removed the crowd chatter.",
- "date": "2026-12-13 14:44 UTC",
+ "v": "2.4",
+ "build": 19,
+ "file": "game-19.html",
+ "sha256": "6e6bc5e5667dddd12903d562edea609b85203825707d5f935e8b148994263144",
+ "notes": "Epic new battle music.",
+ "date": "2026-12-13 14:47 UTC",
  "shell": 1,
  "apk": "",
  "exe": ""
