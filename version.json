@@ -1,10 +1,10 @@
 {
- "v": "2.2.1",
- "build": 14,
- "file": "game-14.html",
- "sha256": "19e06fdaf6256888819a5da654d348f974bfae6c71a31058d4f05402bc4cf3f9",
- "notes": "Cleaner app name: just Sigilborn.",
- "date": "2026-12-13 14:20 UTC",
+ "v": "2.2.2",
+ "build": 15,
+ "file": "game-15.html",
+ "sha256": "a50bf09a4f54b53c59fc0d2f5e8c29d011364b41067433a1f265678f046c5086",
+ "notes": "App is now just called Sigilborn; version shown in the main menu corner.",
+ "date": "2026-12-13 14:21 UTC",
  "shell": 1,
  "apk": "",
  "exe": ""
