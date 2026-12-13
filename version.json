@@ -1,10 +1,10 @@
 {
- "v": "2.3.1",
- "build": 17,
- "file": "game-17.html",
- "sha256": "d7dc4c1a6c5ea7d7420dc98b7fdf663d15e1056b5ae35d18a39eb3588f5304e3",
- "notes": "Softer menu music: no harp or glass dings.",
- "date": "2026-12-13 14:42 UTC",
+ "v": "2.3.2",
+ "build": 18,
+ "file": "game-18.html",
+ "sha256": "992b16d25ee598f15299b34109b1ddb368624d867f91bbdef7fd13156c7de182",
+ "notes": "Menu music: removed the crowd chatter.",
+ "date": "2026-12-13 14:44 UTC",
  "shell": 1,
  "apk": "",
  "exe": ""
