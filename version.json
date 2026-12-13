@@ -1,10 +1,10 @@
 {
- "v": "2.3",
- "build": 16,
- "file": "game-16.html",
- "sha256": "d9a41af275bcf63b63488c1c1aca3ca2acc0d0492b7a9b74ef4dc0040d6186e3",
- "notes": "New calm menu music, and music no longer skips or glitches.",
- "date": "2026-12-13 14:34 UTC",
+ "v": "2.3.1",
+ "build": 17,
+ "file": "game-17.html",
+ "sha256": "d7dc4c1a6c5ea7d7420dc98b7fdf663d15e1056b5ae35d18a39eb3588f5304e3",
+ "notes": "Softer menu music: no harp or glass dings.",
+ "date": "2026-12-13 14:42 UTC",
  "shell": 1,
  "apk": "",
  "exe": ""
